@@ -1,16 +1,54 @@
-# SitePilot
+# 🛫 Dynatrace SitePilot
 
-Dynatrace app that helps users to analyze existing web pages and to set up observability for those sites.
+### Paste a URL. Get full-site observability. In minutes, not weeks.
 
-# Dynatrace SitePilot
+**SitePilot turns any website into an observability game plan.** It X-rays your site from the outside, shows you every script, third party and risk hiding in it, and then sets up Dynatrace monitoring for you, with AI doing the heavy lifting and you staying in control.
 
-## From URL to Full-Stack Observability and Insights
+![Know your site inside out: enter a URL and SitePilot does the rest](images/enter_url.png)
 
-Product vision: An intelligent Dynatrace app that automatically discovers a website's architecture, identifies critical user journeys, analyzes its endpoints and generates all relevant observability configurations with minimal user interaction.
+## ✨ Why you'll love it
 
-The user simply provides a URL. SitePilot does the rest.
+- 🔍 **Zero setup, instant insight**: no agent, no code change, no access to the site needed. A URL is all it takes.
+- 🧠 **AI that explains your site**: Davis CoPilot reviews every domain and script and tells you what it does and how risky it is.
+- 🕵️ **Spot the unknowns**: uncover forgotten third-party scripts, broken requests and monitoring tools you did not know were running (about 190 vendors recognized).
+- 🛡️ **Catch risk early**: missing `integrity` attributes, render-blocking scripts, deep dependency chains and oversized bundles are flagged before your visitors feel them.
+- 🚀 **From insight to action in one click**: create AI-designed synthetic monitors, add Real User Monitoring and generate a live site dashboard straight from the analysis.
+- 🤝 **Built for teams**: share analyses with colleagues and groups, keep favorites, and re-analyze any time to track change.
 
-## What the app does today
+## 📸 See it in action
+
+### 1. Enter a URL, that's it
+
+Performance, security, links and code quality are checked in one go. Three steps: enter a URL, SitePilot analyzes it, you act on the findings.
+
+![Landing page](images/enter_url.png)
+
+### 2. Get the full picture, and act on it
+
+Scripts, domains, dependency depth, code size and failed requests at a glance, followed by one-click actions: **explain with AI**, **detect critical endpoints**, **detect third-party risk**, **set up synthetic tests**, **add RUM** and **generate a dashboard**.
+
+![Site analysis with one-click actions and a generated dashboard](images/page_result.png)
+
+### 3. Monitoring that designs itself
+
+SitePilot builds a synthetic browser monitor with steps chosen by AI: it opens your page, follows the key journeys and runs them from multiple locations on a schedule, so you know about problems before your customers do.
+
+![AI-generated synthetic monitor](images/page_synth_created.png)
+
+## 🎯 Who is it for?
+
+- **Product and engineering teams** who want to know what their site really loads
+- **SREs and observability engineers** onboarding a new site to Dynatrace fast
+- **Sales engineers and consultants** who want a compelling, instant demo on a prospect's own website
+- **Security and compliance folks** auditing third-party exposure
+
+> **The vision:** an intelligent Dynatrace app that automatically discovers a website's architecture, identifies critical user journeys, analyzes its endpoints and generates all relevant observability configurations with minimal user interaction. The user simply provides a URL. SitePilot does the rest.
+
+---
+
+## Under the hood
+
+### What the app does today
 
 SitePilot is a Dynatrace App (built with the Dynatrace App Toolkit, React, TypeScript and the Strato Design System) that analyzes a website **statically**, from the outside, and tells you what it is made of, what is wrong with it and which observability tooling it already uses. Enter a URL and SitePilot builds a map of the page's JavaScript dependencies, its third-party domains and its monitoring/analytics vendors, then adds AI-generated insights from Davis CoPilot.
 
